@@ -1,0 +1,28 @@
+# Node.js
+**/node_modules/
+
+# Next.js
+**/.next/
+
+# NestJS
+**/dist/
+
+# Environment
+**/.env
+**/.env.local
+
+# Logs
+*.log
+
+# TypeScript
+*.tsbuildinfo
+
+# IDE
+.vscode/
+
+# OS
+Thumbs.db
+Desktop.ini
+
+# Coverage
+coverage/
